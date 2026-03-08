@@ -1,0 +1,14 @@
+C:\Users\Rodrigo\Desktop\ULBRA\DESENVOLVIMENTO_BACK-END\TDE-03\bin\Debug\net10.0\TDE-03.exe
+C:\Users\Rodrigo\Desktop\ULBRA\DESENVOLVIMENTO_BACK-END\TDE-03\bin\Debug\net10.0\TDE-03.deps.json
+C:\Users\Rodrigo\Desktop\ULBRA\DESENVOLVIMENTO_BACK-END\TDE-03\bin\Debug\net10.0\TDE-03.runtimeconfig.json
+C:\Users\Rodrigo\Desktop\ULBRA\DESENVOLVIMENTO_BACK-END\TDE-03\bin\Debug\net10.0\TDE-03.dll
+C:\Users\Rodrigo\Desktop\ULBRA\DESENVOLVIMENTO_BACK-END\TDE-03\bin\Debug\net10.0\TDE-03.pdb
+C:\Users\Rodrigo\Desktop\ULBRA\DESENVOLVIMENTO_BACK-END\TDE-03\obj\Debug\net10.0\TDE-03.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rodrigo\Desktop\ULBRA\DESENVOLVIMENTO_BACK-END\TDE-03\obj\Debug\net10.0\TDE-03.AssemblyInfoInputs.cache
+C:\Users\Rodrigo\Desktop\ULBRA\DESENVOLVIMENTO_BACK-END\TDE-03\obj\Debug\net10.0\TDE-03.AssemblyInfo.cs
+C:\Users\Rodrigo\Desktop\ULBRA\DESENVOLVIMENTO_BACK-END\TDE-03\obj\Debug\net10.0\TDE-03.csproj.CoreCompileInputs.cache
+C:\Users\Rodrigo\Desktop\ULBRA\DESENVOLVIMENTO_BACK-END\TDE-03\obj\Debug\net10.0\TDE-03.dll
+C:\Users\Rodrigo\Desktop\ULBRA\DESENVOLVIMENTO_BACK-END\TDE-03\obj\Debug\net10.0\refint\TDE-03.dll
+C:\Users\Rodrigo\Desktop\ULBRA\DESENVOLVIMENTO_BACK-END\TDE-03\obj\Debug\net10.0\TDE-03.pdb
+C:\Users\Rodrigo\Desktop\ULBRA\DESENVOLVIMENTO_BACK-END\TDE-03\obj\Debug\net10.0\TDE-03.genruntimeconfig.cache
+C:\Users\Rodrigo\Desktop\ULBRA\DESENVOLVIMENTO_BACK-END\TDE-03\obj\Debug\net10.0\ref\TDE-03.dll
